@@ -1,0 +1,13 @@
+﻿{
+  "name": "ollama-prompt-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An MCP server that exposes reusable prompt templates powered by a local Ollama model.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": { "start": "node src/server.js" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.15.0",
+    "zod": "^3.25.76"
+  }
+}
